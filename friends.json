@@ -1,0 +1,34 @@
+{
+    "nazmul_001": [
+        "jahan",
+        "maun",
+        "rakib"
+    ],
+    "jahan": [
+        "nazmul_001"
+    ],
+    "rakib": [
+        "maun",
+        "nazmul_001"
+    ],
+    "maun": [
+        "nazmul_001",
+        "rakib"
+    ],
+    "ramin": [
+        "mukta",
+        "real"
+    ],
+    "mehu": [
+        "mukta",
+        "real"
+    ],
+    "mukta": [
+        "mehu",
+        "ramin"
+    ],
+    "real": [
+        "mehu",
+        "ramin"
+    ]
+}
